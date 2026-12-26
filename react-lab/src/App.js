@@ -3,6 +3,7 @@ import ContactList from './components/ContactList';
 import SignUpForm from './components/SignUpForm';
 import MessagePanel from './components/MessagePanel';
 import Counter from './components/Counter';
+import Toggle from './components/Toggle';
 import { contacts } from './data';
 import './App.css';
 
@@ -20,6 +21,7 @@ function App() {
         {/* The key resets the panel when another contact is chosen. */}
         <MessagePanel key={contact.id} contact={contact} />
         <Counter />
+        <Toggle />
       </main>
     </div>
   );
