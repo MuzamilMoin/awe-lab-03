@@ -1,0 +1,17 @@
+.layout { display: flex; min-height: 100vh; }
+.contacts { width: 220px; padding: 16px; background: #12355b; }
+.contacts h2 { color: #fff; }
+.contacts ul { margin: 0; padding: 0; list-style: none; }
+.contact { width: 100%; margin-bottom: 6px; text-align: left; background: transparent; }
+.contact.selected, .contact:hover { background: #2f5d8c; }
+main { flex: 1; max-width: 560px; padding: 24px; }
+.signup { margin-bottom: 14px; padding: 16px; background: #ebebeb; border: 2px solid #222; border-bottom-width: 5px; }
+.signup h2 { margin-top: 0; color: #666; }
+.signup label { display: block; margin-bottom: 12px; color: #555; font-weight: bold; }
+.signup input:not([type='checkbox']) { display: block; box-sizing: border-box; width: 100%; margin-top: 5px; }
+.signup button { background: #222; }
+.row { display: flex; align-items: center; justify-content: space-between; }
+.signup .remember { margin: 0; }
+.error { color: #b3261e; }
+.welcome { padding: 10px; background: #dff3e3; border-radius: 4px; }
+@media (max-width: 600px) { .layout { display: block; } .contacts { width: auto; } }
