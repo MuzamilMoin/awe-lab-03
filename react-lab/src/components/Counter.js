@@ -7,7 +7,8 @@ function Counter({ initialCount = 0 }) {
     <section className="counter">
       <h2>Counter</h2>
       <p>Count: <strong>{count}</strong></p>
-      <button onClick={() => setCount(count + 1)}>Increment</button>
+      <button onClick={() => setCount(count + 1)}>Increment</button>{' '}
+      <button onClick={() => setCount(initialCount)}>Reset</button>
     </section>
   );
 }
